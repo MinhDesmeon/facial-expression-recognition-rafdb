@@ -1,0 +1,21 @@
+# Môi trường
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Dữ liệu (không đưa dataset lên)
+data/
+dataset/
+*.zip
+
+# File tạm của app
+*.tmp
+*.mp4
+
+# Editor và hệ điều hành
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+﻿Mô hình,Params (M),Accuracy (%),Macro-F1 (%),Acc + TTA (%),Macro-F1 + TTA (%),CPU FPS
+Custom CNN (Baseline),1.57,67.99,56.27,67.99,56.24,11.27
+EfficientNet-B0,4.02,83.25,76.09,82.99,75.4,19.81
+MobileNetV3-Large,4.21,81.75,74.87,81.71,75.01,41.52
+Ensemble (MobileNetV3 + EfficientNet-B0) + TTA,8.23,-,-,84.88,78.28,-
